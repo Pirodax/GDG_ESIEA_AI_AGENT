@@ -78,7 +78,7 @@ Retourne une chaîne markdown formatée avec pour chaque offre :
 ## Configuration (`config.py`)
 
 ```python
-RESULTS_PER_PAGE = 5   # nombre d'offres retournées par recherche
+RESULTS_PER_PAGE = 15   # nombre d'offres retournées par recherche
 ADZUNA_COUNTRY = "fr"
 ```
 
@@ -99,6 +99,18 @@ ADZUNA_COUNTRY = "fr"
 - **Aucun résultat Adzuna** : l'agent l'indique et propose d'élargir les critères (ex: retirer le filtre contrat)
 - **API injoignable / erreur HTTP** : message d'erreur clair dans le chat, pas de crash
 - **Clés API manquantes** : vérification au démarrage avec message explicite
+
+---
+
+## Qualité du code (repo partagé aux participants)
+
+Le repo sera distribué aux participants du GDG ESIEA comme support pédagogique. À ce titre :
+
+- **Chaque fichier** commence par un commentaire expliquant son rôle dans l'architecture
+- **Chaque fonction/outil** est documenté avec une docstring (paramètres, valeur de retour, comportement)
+- **Le `README.md`** contient : prérequis, installation, configuration des clés API, et commande de lancement
+- **Le `.env.example`** liste toutes les variables d'environnement nécessaires (sans valeurs)
+- Le code doit être lisible par quelqu'un qui découvre Google ADK pour la première fois
 
 ---
 
