@@ -1,7 +1,7 @@
 # 🔍 Job Search Agent (GDG ESIEA)
 
 Agent conversationnel IA qui trouve des offres d'emploi adaptées à votre profil.
-Construit avec **Google ADK**, **Gemini 2.0 Flash** et l'**API Adzuna**.
+Construit avec **Google ADK**, **Gemini 2.5 Flash** et l'**API Adzuna**.
 
 Développé dans le cadre du premier événement du **GDG ESIEA**.
 
@@ -10,9 +10,9 @@ Développé dans le cadre du premier événement du **GDG ESIEA**.
 ## Comment ça marche ?
 
 ```
-Utilisateur  ──► Gradio (UI chat)  ──► Agent ADK (Gemini 2.0 Flash)
+Utilisateur  ──► Gradio (UI chat)  ──► Agent ADK (Gemini 2.5 Flash)
                                               │
-                                    pose 5 questions
+                                    pose 4 questions
                                               │
                                     ◄── répond une par une
                                               │
@@ -23,7 +23,7 @@ Utilisateur  ──► Gradio (UI chat)  ──► Agent ADK (Gemini 2.0 Flash)
                                                      offres d'emploi
 ```
 
-1. L'agent pose **5 questions** pour construire votre profil (poste, ville, expérience, compétences, contrat)
+1. L'agent pose **4 questions** pour construire votre profil (poste, ville, expérience, contrat)
 2. Dès le profil complet, il appelle automatiquement l'outil `search_jobs`
 3. L'outil interroge l'API Adzuna en **une seule requête HTTP**
 4. Les offres s'affichent dans le chat en markdown
